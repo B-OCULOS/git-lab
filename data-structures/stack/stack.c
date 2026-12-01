@@ -16,6 +16,7 @@ void pop_stack(Stack *s);
 void peek_stack(Stack *s);
 bool isEmpty(Stack *s);
 void size_stack(Stack *s);
+void destroy_stack(Stack *s);
 
 
 int main(void)
@@ -39,7 +40,7 @@ int main(void)
     pop_stack(myStack);
     size_stack(myStack);
     
- 
+    destroy_stack(myStack);
 
     return 0;
 }
@@ -168,8 +169,12 @@ bool isEmpty(Stack *s)
 
 void size_stack(Stack *s)
 {
-    // return s->index;
-    // printf("Size of stack is: %d\n", s->index);
-    int len = sizeof(s->arr) / sizeof(s->arr[0]);
-    printf("Size of stack is: %d\n", len - 1);
+    printf("Size of stack is: %d\n", s->index);
+}
+
+void destroy_stack(Stack *s)
+{
+    // Give back the array first, then the stack itself
+    free(s->arr);
+    free(s);
 }
