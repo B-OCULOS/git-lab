@@ -1,3 +1,3 @@
 # Practice file
-Favorite language: C
+Favorite language: Rust
 End of file
