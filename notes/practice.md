@@ -1,3 +1,3 @@
 # Practice file
-Favorite language: Go
+Favorite language: Go and Rust
 End of file
