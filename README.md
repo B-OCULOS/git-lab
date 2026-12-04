@@ -1,12 +1,34 @@
 # Git Lab
 
-My practice repository for learning Git and GitHub.
+A practice repository where I learned Git and GitHub from zero, using VS Code on Windows.
 
-## Contents
-- `data-structures/stack` : a C stack I wrote while learning
-- `notes` : my Git command notes
+## What is inside
 
-## Getting started
-1. Clone the repository: `git clone https://github.com/B-OCULOS/git-lab.git`
-2. Open the folder in VS Code
-3. Compile the stack: `gcc data-structures/stack/stack.c -o data-structures/stack/stack.exe`
+| Folder | What it holds |
+|---|---|
+| `data-structures/stack` | A stack written in C, using a dynamic array |
+| `notes` | My notes on Git commands and branching |
+
+## Run the stack
+
+Requires a C compiler such as `gcc`.
+
+```
+git clone https://github.com/B-OCULOS/git-lab.git
+cd git-lab
+gcc data-structures/stack/stack.c -o data-structures/stack/stack.exe
+./data-structures/stack/stack.exe
+```
+
+The program asks for numbers to push, then pops and prints them.
+
+## What I practised
+
+- Commits, branches, merges and merge conflicts
+- Cloning, fetching and pulling between two copies
+- Issues and pull requests
+- Tags and releases
+
+## Status
+
+A learning project, not production code. Known limit: the stack does not yet handle a failed memory allocation.
